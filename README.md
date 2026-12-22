@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://discord.com/users/958675374223532062">
-    <img src="https://cdn.discordapp.com/avatars/958675374223532062/avatar.png?size=128" alt="Owner Profile" width="96" height="96" style="border-radius: 50%;" />
+    <img src="assets/owner.png" alt="Owner Profile" width="96" height="96" style="border-radius: 50%;" />
   </a>
 </p>
 
@@ -18,8 +18,7 @@
 A Discord bot built with `discord.js` v14 and `discord-vr-status` that displays the VR headset badge on the bot account and lets users connect their own Discord accounts via Meta OAuth. Includes Components V2 panels, SQLite persistence, owner-only controls, and monitoring commands.
 
 > [!IMPORTANT]
-> The VR indicator is an undocumented Discord feature. The bot path can be changed or ignored
-> by Discord at any time. Nothing here is affiliated with Discord or Meta.
+> The VR indicator is an undocumented Discord feature. The bot path can be changed or ignored by Discord at any time. Nothing here is affiliated with Discord or Meta.
 
 ## Features
 
