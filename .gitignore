@@ -1,0 +1,7 @@
+node_modules/
+.env
+vr_auth.db
+vr_auth.db-shm
+vr_auth.db-wal
+auth/
+*.log
