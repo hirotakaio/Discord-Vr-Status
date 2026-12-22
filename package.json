@@ -1,0 +1,19 @@
+{
+  "name": "discord-vr-status-bot",
+  "version": "1.0.0",
+  "description": "Discord bot with Components V2 panels for Bot VR badge and Account VR OAuth sessions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.5",
+    "discord.js": "^14.19.0",
+    "discord-vr-status": "github:motaz-darawsha/discord-vr-status#v1.1.1",
+    "dotenv": "^16.4.0"
+  },
+  "engines": {
+    "node": ">=22.4.0"
+  },
+  "license": "MIT"
+}
