@@ -1,7 +1,15 @@
 # Discord VR Status Bot
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  <a href="https://discord.com/users/958675374223532062">
+    <img src="https://cdn.discordapp.com/avatars/958675374223532062/avatar.png?size=128" alt="Owner Profile" width="96" height="96" style="border-radius: 50%;" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://discord.com/users/958675374223532062">
+    <img src="https://img.shields.io/badge/Owner-Hirotaka-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Owner" />
+  </a>
   <img src="https://img.shields.io/badge/Node.js-22.4+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License" />
