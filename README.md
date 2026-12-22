@@ -1,6 +1,13 @@
 # Discord VR Status Bot
 
-A Discord bot built with `discord.js` v14 and `discord-vr-status` that displays the VR headset badge on the **bot account** and lets users connect their **own Discord accounts** via Meta OAuth. Includes Components V2 panels, SQLite persistence, owner-only controls, and monitoring commands.
+<p align="center">
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  <img src="https://img.shields.io/badge/Node.js-22.4+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License" />
+</p>
+
+A Discord bot built with `discord.js` v14 and `discord-vr-status` that displays the VR headset badge on the bot account and lets users connect their own Discord accounts via Meta OAuth. Includes Components V2 panels, SQLite persistence, owner-only controls, and monitoring commands.
 
 ## Features
 
