@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://discord.com/users/958675374223532062">
-    <img src="assets/owner.png" alt="Owner Profile" width="96" height="96" style="border-radius: 50%;" />
+    <img src="assets/owner.jpg" alt="Owner Profile" width="96" height="96" style="border-radius: 50%;" />
   </a>
 </p>
 
